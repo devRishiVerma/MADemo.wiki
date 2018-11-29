@@ -16,12 +16,12 @@
  
  Revision History
  
- RevisionDate | Version# | RevisedBy | ApprovedBy | DescriptionOfChange <br>Class
+ RevisionDate | Version# | RevisedBy | ApprovedBy | DescriptionOfChange
 :------------- | :---------- | :-----------  | :-----------| :-------------------------
 f  | a | b | c | d<br>fa fa-bold
  
  
- Name | Action | Tooltip | name <br>Class
+ Name | Action | Tooltip | name 
 :--- | :----- | :-------------- | :----
-bold | toggleBold | toggleBold | Bold<br>fa fa-bold
+bold | toggleBold | toggleBold | Bold
  
