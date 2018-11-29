@@ -19,8 +19,6 @@ d |h  |  |  |
 
 **Expected Result:**
 
-#here
-#*here2
 
 
  
