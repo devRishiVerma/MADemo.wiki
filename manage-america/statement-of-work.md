@@ -4,7 +4,7 @@
 ![Ma](/uploads/ma.png "Ma"){.align-center}
  **ManageAmerica Statement of Work**
  
- Client:
+** Client:
  Client Contact:
  Client Approval Date;
  MA Project Manager:
@@ -13,5 +13,5 @@
  Project Number:
  SOW Version:
  Date:
- 
+ **
  
