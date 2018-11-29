@@ -1,7 +1,7 @@
 <!-- TITLE: Statement Of Work -->
 <!-- SUBTITLE: A quick summary of Statement Of Work -->
 
-![Ma](/uploads/ma.png "Ma"){.align-center}<br><br>
+![Ma](/uploads/ma.png "Ma"){.align-center}<br>
  **ManageAmerica Statement of Work**
  
  **Client:
