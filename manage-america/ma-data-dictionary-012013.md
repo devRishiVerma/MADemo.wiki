@@ -98,3 +98,103 @@ Residents | Marketing Opt Out Insurance | Q1 | Direct Marketing Campaign - Insur
 Residents | Move in Comments | Q1 | 
 Residents | Move in Date | Q1 | 
 Residents | Move In From Offsite | Q1 | 
+Residents | Move In Process Date | System Generated | Date MA User Processed Move In
+Residents | Move Out Process Date | System Generated | Date MA User Processed Move Out
+Residents | Move In Reason | Q1 | 
+Residents | Move In Reason Id | Q1 | 
+Residents | Move Out Agreement | Move Out Screen | 
+Residents | Move Out Date | Move Out Screen | Date of Move Out
+Residents | Move Out Has Agreement | Move Out Screen | 
+Residents | Move Out Home Action | Move Out Screen | 
+Residents | Moveout Reason | Move Out Screen | Abandoned, Evicted, Etc.
+Residents | Moveout Reason Comments | Move Out Screen | Entered by MA User
+Residents | Notes Count | System Generated | Total Number of Notes Entered
+Residents | Notes Info | Resident Note Pad | Note Details
+Residents | Notices Count | System Generated | Total Number of Notices Generated
+Residents | Notices Info | Resident Note Pad | Notice Details
+Residents | NSF Count | System Generated | Total Number of NSF payments
+Residents | NSF Info | Resident Ledger | NSF Details
+Residents | Occ Type | Q1 | Regular, Renter, RV-Annual or RV-Seasonal
+Residents | On Site | Q1 | Primary Resident Currently in Home
+Residents | On Stop | Q1 | Checks accepted?
+Residents | Permission to Enter | Q1 | 
+Residents | Pets Count | System Generated | Total Number of Pets
+Residents | Pets Info | Resident Admin/Lease Details	Pet Detail
+Residents | Phone | Q1 | Primary Resident Telephone Number
+Residents | Portfolio | System Generated | Defined Corporate Portfolio
+Residents | Primary Borrower | Q1 | Yes or No
+Residents | Promotion | Q1 | 
+Residents | Promotion Desc | Q1 | 
+Residents | Prop Code | System Generated | Property Entity ID
+Residents | Prospectus Type | Q1 | 
+Residents | Prospectus Type Id | Q1 | 
+Residents | Q1 Base Rent | Q1 | Current Base Rent Amount
+Residents | Q1 Market Rent | Q1 | Current Market Rent Amount
+Residents | Reg Owner | Q1 | Registered Owner of Home
+Residents | Regular | EFT Payment Amount | EFT Administration	EFT Dollar Amount
+Residents | Regular | EFT Payment Method | EFT Administration	EFT Payment Type
+Residents | Relationship | Q1 | Self or Other
+Residents | Resident Group ID | System Generated | System generated
+Residents | Sales Agent | Q1 | 
+Residents | Sales Agent Name | Q1 | 
+Residents | Sales Agent Not Original | Q1 | 
+Residents | FICO | Q1 | Credit Score
+Residents | Schedule Move Out Date | Q1 | Anticipated Move Out Date
+Residents | Signitor | Q1 | Is Lease Signatory
+Residents | Site Address | Q1 | Physical Site Address
+Residents | Site Type | Q1 | MH, RV M/R or STR
+Residents | SOS | Q1 | Site Occupancy Status
+Residents | SOS After Moveout | Move Out Screen | Vacant, Model, etc.
+Residents | SOS Before Moveout | Q1 | Resident Occupied, Abandoned, etc
+Residents | Space Code | System Generated | Space ID Number
+Residents | State | Q1 | Billing State/Province
+Residents | Storage Count | System Generated | Total Number of Storage Units
+Residents | Storage Info | Q1 | Storage Details
+Residents | Total Monthly Housing Cost | Q1 | Base Rent plus Q2 Home Rent Charges
+Residents | Use Billing Address | Q1 | Yes or No
+Residents | Vehicles Count | System Generated | Total Number of Vehicles
+Residents | Vehicles Info | Resident Admin/Lease Details | Vehicle Detail
+Residents | Year of Birth | Q1 | Primary Resident Birth Year
+Additional Occupants (M) | Addtl Occ Resident Id | System Generated | Assigned Number
+Additional Occupants (M) | Age | Q1 | Primary Resident DOB
+Additional Occupants (M) | Billing Address | Q1 | Billing Address
+Additional Occupants (M) | Billing Address2 | Q1 | Billing Address 2
+Additional Occupants (M) | Billing City | Q1 | Billing  City
+Additional Occupants (M) | Billing Country | Q1 | Billing  Country
+Additional Occupants (M) | Billing State | Q1 | Billing  State
+Additional Occupants (M) | Billing Zip | Q1 | Billing  Zip
+Additional Occupants (M) | Cell | Q1 | Addtl Occ Cell Phone Number
+Additional Occupants (M) | Current Or Former | System Generated | Resident Status
+Additional Occupants (M) | Current Resident | System Generated | Only Current Residents
+Additional Occupants (M) | Email | Q1 | Addtl Occ Email Address
+Additional Occupants (M) | Emergency Contact Address1 | Q1 | Addtl Occ Emergency Contact Address1
+Additional Occupants (M) | Emergency Contact Address2 | Q1 | Addtl Occ Emergency Contact Address2
+Additional Occupants (M) | Emergency Contact City | Q1 | Addtl Occ Emergency Contact City
+Additional Occupants (M) | Emergency Contact Email | Q1 | Addtl Occ Emergency Contact Email
+Additional Occupants (M) | Emergency Contact Fax | Q1 | Addtl Occ Emergency Contact Fax
+Additional Occupants (M) | Emergency Contact Name | Q1 | Addtl Occ Emergency Contact Name
+Additional Occupants (M) | Emergency Contact Phone | Q1 | Addtl Occ Emergency Contact Phone
+Additional Occupants (M) | Emergency Contact State | Q1 | Addtl Occ Emergency Contact State
+Additional Occupants (M) | Emergency Contact Zip | Q1 | Addtl Occ Emergency Contact Zip
+Additional Occupants (M) | Employer Address1 | Q1 | Addtl Occ Employer Address1
+Additional Occupants (M) | Employer Address2 | Q1 | Addtl Occ Employer Address2
+Additional Occupants (M) | Employer City | Q1 | Addtl Occ Employer City
+Additional Occupants (M) | Employer Email | Q1 | Addtl Occ Employer Email
+Additional Occupants (M) | Employer Fax | Q1 | Addtl Occ Employer Fax
+Additional Occupants (M) | Employer Name | Q1 | Addtl Occ Employer Name
+Additional Occupants (M) | Employer Phone | Q1 | Addtl Occ Employer Phone
+Additional Occupants (M) | Employer State | Q1 | Addtl Occ Employer State
+Additional Occupants (M) | Employer Zip | Q1 | Addtl Occ Employer Zip
+Additional Occupants (M) | Fax | Q1 | Addtl Occ Fax Number
+Additional Occupants (M) | First Name | Q1 | Addtl Occ First name
+Additional Occupants (M) | Former Resident | System Generated | Former Residents Only
+Additional Occupants (M) | Include for Legal | Q1 | Yes or No
+Additional Occupants (M) | Is DBA | Q1 | Yes or No
+Additional Occupants (M) | Is Minor | Q1 | Minor Children
+Additional Occupants (M) | Is Spanish Speaking | Q1 | 
+Additional Occupants (M) | Temporary Guest | Q1 | Yes or No
+Additional Occupants (M) | Last Name | Q1 | Addtl Occ Last Name
+Additional Occupants (M) | Listing Agent | Q1 | 
+Additional Occupants (M) | LPO Contract End Date | Q1 | 
+Additional Occupants (M) | LPO Contract Start Date | Q1 | 
+Additional Occupants (M) | Move in Date | Q1 | Addtl Occ Move In Date
