@@ -5,7 +5,7 @@
  **ManageAmerica Statement of Work**
  
 **Client:**<br>**Client Contact:**<br>**Client Approval Date:**<br>**MA Project Manager:**<br>
- **Project Name:**<br>**Project Number:**<br>**SOW Version:**<br>**Date:**
+<br> **Project Name:**<br>**Project Number:**<br>**SOW Version:**<br>**Date:**
  
 **Revision History**
  
