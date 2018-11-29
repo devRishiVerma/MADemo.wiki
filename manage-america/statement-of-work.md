@@ -4,14 +4,14 @@
 ![Ma](/uploads/ma.png "Ma"){.align-center}<br>
  **ManageAmerica Statement of Work**
  
-**Client:**
-**Client Contact:**
-**Client Approval Date:**
-**MA Project Manager:**
+**Client:**<br>
+**Client Contact:**<br>
+**Client Approval Date:**<br>
+**MA Project Manager:**<br>
  
-**Project Name:**
-**Project Number:**
-**SOW Version:**
+**Project Name:**<br>
+**Project Number:**<br>
+**SOW Version:**<br>
 **Date:**
  
 **Revision History**
