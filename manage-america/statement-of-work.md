@@ -16,9 +16,9 @@
  
  Revision History
  
- Revision Date | Version # |  Revised  By |  Approved By | Description Of Change
+ Revision Date | Version # |  Revised  By |  Approved By | Description Of Change <br>Class
 :-------------   | :---------- | :-----------   | : --------------| :-------------------------
-f  | a | b | c | d
+f  | a | b | c | d<br>fa fa-bold
  
  
  Name | Action | Tooltip | name <br>Class
