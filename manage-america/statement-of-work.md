@@ -18,7 +18,7 @@ d |h  |  |  |
 
 
 **Expected Result:**
-   * helo
+ * helo
  * world
  * what
  * is there
