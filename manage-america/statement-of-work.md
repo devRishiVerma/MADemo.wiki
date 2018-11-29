@@ -14,9 +14,24 @@
  SOW Version:
  Date:**
  
- Revision History
+ **Revision History**
  
  Revision Date | Version # | Revised By | Approved By | Description Of Change
 :------------- | :---------- | :-----------  | :-----------| :-------------------------
  |  |  |  | 
  
+**Purpose**
+
+**Scope (Description of work to be completed)**
+
+
+**Expected Result**
+
+
+
+
+
+
+**Acceptance and Approval:**
+
+Acceptance and approval of this MA Statement of Work shall be demed given by Client by a replying "Approved" to the email to which this document is attached  
