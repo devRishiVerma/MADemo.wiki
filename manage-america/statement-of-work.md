@@ -3,7 +3,7 @@
 
 ![Ma](/uploads/ma.png "Ma"){.align-center}<br>
  **ManageAmerica Statement of Work**
- 
+
 **Client:**
 **Client Contact:**
 **Client Approval Date:**
