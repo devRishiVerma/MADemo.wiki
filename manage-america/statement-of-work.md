@@ -6,7 +6,7 @@
  
  **Client:
  Client Contact:
- Client Approval Date;
+ Client Approval Date:
  MA Project Manager:**
  
  **Project Name:
@@ -20,12 +20,12 @@
 :------------- | :---------- | :-----------  | :-----------| :-------------------------
  |  |  |  | 
  
-**Purpose**
+**Purpose:**
 
-**Scope (Description of work to be completed)**
+**Scope (Description of work to be completed):**
 
 
-**Expected Result**
+**Expected Result:**
 
 
 
