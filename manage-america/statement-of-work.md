@@ -17,7 +17,7 @@
  Revision History
  
  RevisionDate | Version# | RevisedBy | ApprovedBy | DescriptionOfChange <br>Class
-:-------------   | :---------- | :-----------   | : --------------| :-------------------------
+:------------- | :---------- | :-----------  | :-----------| :-------------------------
 f  | a | b | c | d<br>fa fa-bold
  
  
