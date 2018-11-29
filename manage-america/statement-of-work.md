@@ -19,6 +19,12 @@ d |h  |  |  |
 
 **Expected Result:**
 
+
+
+
+
+
+
 **Acceptance and Approval:**
 
 Acceptance and approval of this MA Statement of Work shall be demed given by Client by a replying "Approved" to the email to which this document is attached  
