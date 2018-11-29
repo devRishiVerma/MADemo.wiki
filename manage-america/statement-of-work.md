@@ -9,9 +9,9 @@
  Client Approval Date;
  MA Project Manager:**
  
- Project Name:
+ **Project Name:
  Project Number:
  SOW Version:
- Date:
+ Date:**
  
  
