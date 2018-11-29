@@ -21,7 +21,7 @@
 f  | a | b | c | d
  
  
- Name | Action | Tooltip<br>Class | name
+ Name | Action | Tooltip | name <br>Class
 :--- | :----- | :--------------
 bold | toggleBold | Bold<br>fa fa-bold
  
