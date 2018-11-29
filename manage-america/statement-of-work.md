@@ -18,8 +18,8 @@ d |h  |  |  |
 
 
 **Expected Result:**
- * helo
-   * world
+   * helo
+ * world
  * what
  * is there
 
