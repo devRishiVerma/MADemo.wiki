@@ -17,4 +17,12 @@ Existing MangeAmerica Users
 * ActionsBox
   * Customization of Actions Box
   * Resident Admin
-  *   
+  * Customizable Quicklinks
+  * Resident Listion
+  * Summary Tab
+  * Quickset Tab
+  * Op Center
+  * View End of MOnth Schedule
+* Manuals and View Map Links
+* General Suppoer
+* ManageAmerica University
