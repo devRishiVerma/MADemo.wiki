@@ -67,6 +67,7 @@ Click on ManageAmerica 2.0 reveal (2) in the top left corner i=of the screen to 
 >Find Resident Search Bar
 
 ManageAmerica 2.0's new Find Resident search bar features enhanced search functionality that allows users to search by site number (or a portion of a site number), first name , or last name.
+
 ![Residentserarchbar](/uploads/residentserarchbar.jpg "Residentserarchbar"){.align-center}
 
 To **Find Resident** search bar provides a responsive list that will update as the user types in the field(1), immediately providng possible matches of both current and former residents from communities visible per the user access promissions.
