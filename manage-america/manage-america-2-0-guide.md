@@ -3,3 +3,18 @@
 Existing MangeAmerica Users
 
 >  Table of Content
+* LogIn Page
+* Landing Page
+* MA Classic View Link and ManageAmerica 2.0 Peel
+* Find Resident Search Bar
+* Message Center
+* Information Center
+		* Veiw All Graphs Link
+		* Summary Level Dropdown
+* Banking, Billing and ActionsBoxes
+* Banking Box
+* Billing Box
+* ActionsBox
+  * Customization of Actions Box
+  * Resident Admin
+  *   
