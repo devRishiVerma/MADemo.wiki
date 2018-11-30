@@ -2,4 +2,4 @@
  **Manage America 2.0 Guide:**<br>
 Existing MangeAmerica Users
 
-{mactoc}
+## Table of Content
