@@ -32,3 +32,4 @@ Existing MangeAmerica Users
 
 
 > LogIn Page
+The ManageAmerica 2.0 **LOGIN** page continue to utilize the same Manage America **Username** (1) and **Password** (2) used for ManageAmerica Classic. If a user has forgotten their username of password, click the **CLICK HERE** link (3).
