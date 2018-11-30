@@ -60,7 +60,8 @@ To reference the ManageAmerica Classic interface, use the **MA CLASSIC VIEW** li
 
 
 Click on ManageAmerica 2.0 reveal (2) in the top left corner i=of the screen to peel back the ManageAmerica Classic View and return to the ManageAmerica 2.0 interface.
-<br>
+
+
 ![Maclassic](/uploads/maclassic.jpg "Maclassic"){.align-center}
 <br><br><br>
 >Find Resident Search Bar
