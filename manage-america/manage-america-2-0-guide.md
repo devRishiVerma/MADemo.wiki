@@ -150,7 +150,7 @@ The new **ACTIONS** box includes **MAKE RESERVATIONS** and **RESIDENT ADMIN**, b
 
 New customizable Quicklinks within the** ACTIONS** box provides one-click access to a user's selected ManageAmerica modules. Click on the inverted triangle icon (1) to expand the **ACTIONS** box, as shown at left, and begin customizing your experience. **GETTING STARTED** provides simple instructions on how to utilize this new functionality. Click on the Pencil icon (2) to create and edit a list of up to nine links. Customized Quicklinks will be accessible from the **ACTIONS** box every time you log in. To collapse the **ACTIONS** box, click on the inverted triangle icon (1). 
 
-![Actions Customization](https://github.com/devRishiVerma/MADemo/wiki./uploads/actions-customization.jpg "Actions Customization"){.align-center}
+![Actions Customization](https://github.com/devRishiVerma/MADemo/wiki/uploads/actions-customization.jpg "Actions Customization"){.align-center}
 <br><br><br>
 
 >Resident Admin
