@@ -40,7 +40,7 @@ The ManageAmerica 2.0 **LOGIN** page continue to utilize the same Manage America
 
 The Landing Page gives an overview of the core modules and increase functionality of the new ManageAmerica 2.0 interface.
 
-![Landing Page](/uploads/landing-page.jpg "Landing Page"){.align-center}
+![Landing Page](~/uploads/landing-page.jpg "Landing Page"){.align-center}
 
 The ManageAmerica Classic foundation remains visible in the organization of the **BANKING** (1), **BILLING** (2) and **ACTIONS** (3) boxes, with information cleanly compartmentalized.
 <br>
