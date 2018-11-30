@@ -50,7 +50,7 @@ Use the **Change Property** Dropdown (5) to move from one property to next prope
 
 Use the **Find Resident ** search bar (7) to serarch by site number (or a portion of a site number), first name, or last name.
 
-The **MESSAGE CENTER** (8) alerts you to the latest information from ManageAmerica. 
+The **MESSAGE CENTER** (8) alerts you to the latest information from ManageAmerica. <br><br><br>
 
 >MA Classic View Link and ManageAmerica 2.0 Peel 
 
@@ -72,5 +72,6 @@ ManageAmerica 2.0's new Find Resident search bar features enhanced search functi
 
 To **Find Resident** search bar provides a responsive list that will update as the user types in the field(1), immediately providng possible matches of both current and former residents from communities visible per the user access promissions.
 
-Please note that clicking on a resident from Resident Search bar will take the user directly into the new Resident Admin.
+Please note that clicking on a resident from Resident Search bar will take the user directly into the new Resident Admin.<br><br><br>
+
 
