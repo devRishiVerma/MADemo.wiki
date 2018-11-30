@@ -55,10 +55,13 @@ The **MESSAGE CENTER** (8) alerts you to the latest information from ManageAmeri
 >MA Classic View Link and ManageAmerica 2.0 Peel 
 
 To reference the ManageAmerica Classic interface, use the **MA CLASSIC VIEW** link in the top right corner of the screen.
+<br>
 ![Maclassicview](/uploads/maclassicview.jpg "Maclassicview")
 
 Click on ManageAmerica 2.0 reveal (2) in the top left corner i=of the screen to peel back the ManageAmerica Classic View and return to the ManageAmerica 2.0 interface.
+<br>
 ![Maclassic](/uploads/maclassic.jpg "Maclassic"){.align-center}
+<br><br><br>
 >Find Resident Search Bar
 
 ManageAmerica 2.0's new Find Resident search bar features enhanced search functionality that allows users to search by site number (or a portion of a site number), first name , or last name.
