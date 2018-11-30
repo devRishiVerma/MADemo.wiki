@@ -55,7 +55,8 @@ The **MESSAGE CENTER** (8) alerts you to the latest information from ManageAmeri
 >MA Classic View Link and ManageAmerica 2.0 Peel 
 
 To reference the ManageAmerica Classic interface, use the **MA CLASSIC VIEW** link in the top right corner of the screen.
-![Maclassicview](/uploads/maclassicview.jpg "Maclassicview"){.align-center}
+![Maclassicview](/uploads/maclassicview.jpg "Maclassicview")
+
 Click on ManageAmerica 2.0 reveal (2) in the top left corner i=of the screen to peel back the ManageAmerica Classic View and return to the ManageAmerica 2.0 interface.
 ![Maclassic](/uploads/maclassic.jpg "Maclassic"){.align-center}
 >Find Resident Search Bar
