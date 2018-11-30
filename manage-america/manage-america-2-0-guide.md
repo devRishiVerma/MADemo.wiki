@@ -9,8 +9,8 @@ Existing MangeAmerica Users
 * Find Resident Search Bar
 * Message Center
 * Information Center
-		*Veiw All Graphs Link
-		*Summary Level Dropdown
+		** Veiw All Graphs Link
+		** Summary Level Dropdown
 * Banking, Billing and ActionsBoxes
 * Banking Box
 * Billing Box
